@@ -1,6 +1,8 @@
 ---
 pagetitle: "Page not found · Antonio Avila-Uribe"
 page-layout: custom
+# Served at any missing address, so it must not claim a canonical URL.
+canonical-url: false
 ---
 
 ::: {.page-inner .wrap}

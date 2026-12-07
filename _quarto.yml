@@ -20,7 +20,11 @@ project:
     - cv/teaching_statement.pdf
     - images/
     - assets/fonts/
+    - assets/goatcounter.js
+    - assets/LICENSE_goatcounter.txt
     - robots.txt
+    # Old Google Sites path /home (GitHub Pages serves /home from home.html).
+    - home.html
 
 website:
   title: "Antonio Avila-Uribe"
@@ -43,6 +47,7 @@ format:
     theme:
       light: [assets/theme.scss]
     lang: en-GB
+    canonical-url: true
     toc: false
     anchor-sections: false
     smooth-scroll: false
