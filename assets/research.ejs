@@ -1,0 +1,61 @@
+<%
+// Renders items from data/research.yml (see the field list at the top of that file).
+// Quarto's EJS: the "=" tag outputs raw HTML, the "-" tag outputs escaped text.
+// Keep markup unindented: the output is read as Markdown, where indented lines become code.
+const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+const slug = (s) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 60);
+const joinNames = (people, etAl) => {
+  const names = people.map((p) => {
+    const n = p.url ? `<a href="${esc(p.url)}">${esc(p.name)}</a>` : esc(p.name);
+    return p.me ? `<strong class="me">${n}</strong>` : n;
+  });
+  if (etAl) return names.join(", ") + " and others";
+  if (names.length < 2) return names.join("");
+  return names.slice(0, -1).join(", ") + " and " + names[names.length - 1];
+};
+const compact = (item) => item.section === "wip" || item.section === "policy";
+%>
+<div class="list paper-list">
+<% for (const item of items) {
+  const parts = [];
+  if (item.authors) parts.push(joinNames(item.authors));
+  if (item.coauthors) parts.push("with " + joinNames(item.coauthors, item.et_al));
+  if (item.venue) parts.push(`<cite>${esc(item.venue)}</cite>${item.issue ? " " + esc(item.issue) : ""}`);
+  if (item.note) parts.push(esc(item.note));
+  if (compact(item) && item.links) {
+    for (const l of item.links) parts.push(`<a href="${esc(l.url)}">${esc(l.text)}</a>${l.note ? " " + esc(l.note) : ""}`);
+  }
+  const meta = parts.join(' <span class="sep" aria-hidden="true">·</span> ');
+  const classes = ["paper"];
+  if (compact(item)) classes.push("paper-compact");
+  if (item.figure) classes.push("has-figure");
+  if (item.label) classes.push("paper-featured");
+  const absId = "abstract-" + slug(item.title);
+  const fig = item.figure;
+  // Featured paper (has a label, i.e. the JMP): summary visible, toggle opens the full abstract.
+  // Every other paper: nothing visible, toggle opens the summary only (the abstract if there is
+  // no summary yet).
+  const featured = !!item.label;
+  const visibleSummary = featured ? item.summary : null;
+  const panel = featured ? (item.abstract || []) : (item.summary ? [item.summary] : (item.abstract || []));
+  const toggleText = featured || !item.summary ? "Abstract" : "Summary";
+%>
+<article class="<%= classes.join(' ') %>" <%= metadataAttrs(item) %>>
+<div class="paper-body">
+<% if (item.label) { %><p class="paper-label"><%- item.label %></p><% } %>
+<h4 class="paper-title"><% if (item.url) { %><a href="<%- item.url %>"><%- item.title %></a><% } else { %><%- item.title %><% } %></h4>
+<% if (meta) { %><p class="paper-meta"><%= meta %></p><% } %>
+<% if (visibleSummary) { %><p class="paper-summary"><%- visibleSummary %></p><% } %>
+<% if (!compact(item) && (item.links || panel.length)) { %>
+<div class="paper-links"><% for (const l of (item.links || [])) { %><a href="<%- l.url %>"><%- l.text %></a><% } %><% if (panel.length) { %><button type="button" class="abstract-toggle" aria-expanded="false" aria-controls="<%= absId %>"><%- toggleText %></button><% } %></div>
+<% } %>
+<% if (!compact(item) && panel.length) { %>
+<div class="paper-abstract" id="<%= absId %>" hidden><% for (const para of panel) { %><p><%- para %></p><% } %></div>
+<% } %>
+</div>
+<% if (fig) { %>
+<figure class="paper-figure"><picture><source type="image/webp" srcset="images/<%- fig.name %>-480.webp 480w, images/<%- fig.name %>-960.webp 960w" sizes="(min-width: 820px) 380px, 100vw"><img src="images/<%- fig.name %>-960.jpg" srcset="images/<%- fig.name %>-480.jpg 480w, images/<%- fig.name %>-960.jpg 960w" sizes="(min-width: 820px) 380px, 100vw" width="<%- fig.width %>" height="<%- fig.height %>" alt="<%- fig.alt %>" loading="lazy" decoding="async"></picture></figure>
+<% } %>
+</article>
+<% } %>
+</div>

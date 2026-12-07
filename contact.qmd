@@ -1,0 +1,29 @@
+---
+pagetitle: "Contact · Antonio Avila-Uribe"
+description: "How to contact Antonio Avila-Uribe: email, X, Bluesky and LinkedIn."
+page-layout: custom
+body-classes: page-contact
+---
+
+::: {.page-inner .wrap}
+
+<h1>Contact</h1>
+
+<p class="lead">The best way to reach me is by email.</p>
+
+## Email
+
+<ul class="contact-list">
+<li><span class="contact-label">European Commission</span><a href="mailto:antonio.avila-uribe@ec.europa.eu">antonio.avila-uribe[at]ec.europa.eu</a> <span class="contact-note">(main)</span></li>
+<li><span class="contact-label">London School of Economics</span><a href="mailto:A.Avila2@lse.ac.uk">A.Avila2[at]lse.ac.uk</a></li>
+</ul>
+
+## Elsewhere
+
+<ul class="contact-list">
+<li><span class="contact-label">X</span><a href="https://x.com/a_avilauribe">@a_avilauribe</a></li>
+<li><span class="contact-label">Bluesky</span><a href="https://bsky.app/profile/antonioavilauribe.com">@antonioavilauribe.com</a></li>
+<li><span class="contact-label">LinkedIn</span><a href="https://www.linkedin.com/in/antonio-avila/">linkedin.com/in/antonio-avila</a></li>
+</ul>
+
+:::

@@ -80,6 +80,11 @@
     - name: Brian Shields
   venue: Grantham Research Institute Working Paper
   issue: "No. 411"
+  summary: >-
+    Using administrative data for the years 2005-2015, we employ a difference-in-differences
+    approach to assess the LEZ’s effect on standardised Key Stage 2 results (age 11). We find a
+    statistically and economically significant improvement of 0.09 standard deviations in test
+    scores for students within the LEZ, and larger positive effects in low-performing schools.
   abstract:
     - >-
       This paper evaluates the impact of London’s Low-Emission Zone (LEZ) on test scores among
@@ -102,6 +107,29 @@
     - name: Luc Feyen
   et_al: true
   note: Under review
+  summary: >-
+    We map 37 climate impacts for 1366 regions of Europe in 2050 under different levels of global
+    warming. Mortality and economic impacts are highly skewed towards eastern and southern Europe,
+    and poorer regions and older societies will be disproportionately affected.
+  abstract:
+    - >-
+      Unprecedented warming (Forster et al., 2024) and escalating climate extremes (Pradhan et al.,
+      2022) in Europe call for urgent climate adaptation. Prioritizing investments requires a
+      fine-scale geographical characterisation of environmental, health, and socio-economic
+      impacts. Here we map 37 climate impacts for 1366 regions of Europe in 2050 under different
+      levels of global warming. Results show a greatly imbalanced and regressive distribution of
+      climate risks across Europe, aggravated by increasing global warming. Human mortality from
+      non-optimal temperatures and poor air quality ranges across regions from 50 to more than 300
+      deaths per 100,000 population, while economic damages vary from 0.5 to more than 5% of
+      regional average disposable income. Mortality and economic impacts are highly skewed towards
+      eastern and southern Europe, where wildfires, drought and water scarcity are of particular
+      concern. This will considerably damage agriculture, reduce labour productivity and
+      deteriorate biodiversity, while elsewhere climate risks mainly manifest through asset
+      destruction owing to floods and windstorms, with coastal communities especially at risk.
+      Poorer regions and older societies will be disproportionately affected. In order to avoid
+      climate change widening the disparity across its regions, Europe needs to gear up climate
+      adaptation action. Our fine-scale assessment helps to guide European cohesion policies in
+      targeting regions, sectors and social groups to achieve just climate adaptation.
   links:
     - text: Preprint
       url: https://www.researchsquare.com/article/rs-6369925/v1
@@ -133,6 +161,30 @@
     - name: Ganga Shreedhar
   venue: Frontiers in Environmental Health
   issue: "5 (2026)"
+  summary: >-
+    We propose a framework for vulnerability to air pollution with three interrelated dimensions
+    (exposure, susceptibility and adaptation) and use it to structure a narrative review of
+    multi-disciplinary evidence. We show how adaptation behaviour can moderate the relationship
+    between pollution and impacts, while behavioural choices like heating, cooking and ventilation
+    mediate that relationship.
+  abstract:
+    - >-
+      Air pollution remains a major environmental health challenge, imposing wide-ranging burdens
+      on populations in high- and middle-income countries where it remains a policy-relevant
+      problem. Despite this, existing frameworks for understanding who is most affected, and why,
+      rarely account for the behavioural mechanisms that shape individual vulnerability. This
+      review paper proposes a framework to describe vulnerability to air pollution and situates the
+      role of behaviour in the pathway from pollution to individual outcomes. We consider a broad
+      definition of vulnerability, comprised of three interrelated dimensions: exposure (pollutant
+      concentration encountered by an individual), susceptibility (how much an individual’s
+      well-being is harmed given their exposure), and adaptation (actions taken to reduce exposure
+      or susceptibility). We use this framework to structure a narrative review of
+      multi-disciplinary evidence, touching on a broad set of impacts from physical and mental
+      health to economic outcomes. We show how adaptation behaviour can moderate the relationship
+      between pollution and impacts, while behavioural choices like heating, cooking and
+      ventilation mediate that relationship. Finally, we discuss important overlaps across
+      dimensions of vulnerability, where some components reinforce or attenuate the impacts of
+      others.
   links:
     - text: Journal
       url: https://doi.org/10.3389/fenvh.2026.1690373
@@ -152,6 +204,37 @@
     - name: Dorice Agol
   venue: Climate Risk Management
   issue: "48 (2025)"
+  summary: >-
+    We use firm-level survey data from semi-arid regions of Senegal and Kenya to study how female
+    representation in the ownership or management of micro and small businesses shapes their
+    adaptation to extreme weather events. Businesses with female leadership that faced more extreme
+    events adopted more sustainable and fewer unsustainable adaptation strategies than those with
+    only male leadership, and adaptation assistance can support them to a greater extent.
+  abstract:
+    - >-
+      Literature on gender and climate change adaptation tends to propose that women are both
+      especially vulnerable to climate change and especially valuable to climate change adaptation,
+      but these ideas have been little considered in the context of adaptation within small
+      businesses and have rarely been tested through quantitative empirical analysis. This paper
+      responds to this gap within existing literature and explores how female representation in the
+      ownership or management structures of micro and small businesses shapes firm-level adaptive
+      capacity, as implied through adaptation behaviour. Using firm-level survey data from
+      semi-arid regions of Senegal and Kenya, we employ a Poisson regression model to empirically
+      investigate how female representation in ownership and management of micro and small
+      businesses affects adoption of firm-level sustainable and unsustainable adaptation
+      strategies, with increasing exposure to extreme weather events. Our results show that
+      businesses with female leadership that faced a larger number of extreme events adopt more
+      sustainable and fewer unsustainable strategies than those with only male leadership. We
+      interpret this result recognising that unsustainable adaptation strategies, such as selling
+      business assets, require a business to have access to business assets and resources and thus
+      are an outcome of a business’ coping capacity. Consistent with literature, we then identify
+      that adaptation assistance can mitigate some of the harmful effects of climate shocks and
+      additionally support micro and small businesses with female leadership to adopt more
+      adaptation strategies (both sustainable and unsustainable) – and to a greater extent than
+      businesses with only male leadership. Results evidence the value and efficiency of developing
+      an inclusive business enabling environment for adaptation that targets women entrepreneurs,
+      not just for delivering on equitable climate justice agendas, but also for strategic
+      upscaling of resilience.
   links:
     - text: Journal
       url: https://doi.org/10.1016/j.crm.2025.100699

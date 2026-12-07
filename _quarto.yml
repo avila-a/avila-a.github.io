@@ -1,0 +1,54 @@
+project:
+  type: website
+  output-dir: _site
+  # Render only the site pages (keeps README, old drafts and notes out of the build).
+  render:
+    - index.qmd
+    - contact.qmd
+    - 404.qmd
+  # Copied as-is so existing links to https://avila-a.github.io/cv/<file>.pdf keep working.
+  # Listed one by one so stray local PDFs in cv/ are never published by accident.
+  resources:
+    - cv/CV_Academic.pdf
+    - cv/CV_Academic_jm.pdf
+    - cv/US_PM2_5_WP_PMsmoke.pdf
+    - cv/German_LEZ_WP.pdf
+    - cv/German_LEZ_WP_did.pdf
+    - cv/EUstrategicpositioningWP.pdf
+    - cv/Corbett_Rev&Res_monitor_aej_revised.pdf
+    - cv/research_statement_reviewed.pdf
+    - cv/teaching_statement.pdf
+    - images/
+    - assets/fonts/
+    - robots.txt
+
+website:
+  title: "Antonio Avila-Uribe"
+  site-url: "https://www.antonioavilauribe.com"
+  description: "Antonio Avila-Uribe is an environmental economist at the European Commission's Joint Research Centre working on the economic impacts of climate change, air pollution and environmental policy."
+  favicon: assets/favicon.svg
+  image: images/og-portrait.jpg
+  open-graph:
+    locale: en_GB
+  twitter-card:
+    creator: "@a_avilauribe"
+    card-style: summary
+  page-navigation: false
+  search: false
+  reader-mode: false
+  bread-crumbs: false
+
+format:
+  html:
+    theme:
+      light: [assets/theme.scss]
+    lang: en-GB
+    toc: false
+    anchor-sections: false
+    smooth-scroll: false
+    code-copy: false
+    link-external-icon: false
+    link-external-newwindow: false
+    include-in-header: assets/head.html
+    include-before-body: assets/header.html
+    include-after-body: assets/footer.html

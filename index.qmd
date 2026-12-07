@@ -1,0 +1,111 @@
+---
+pagetitle: "Antonio Avila-Uribe · Environmental economist"
+description: "Antonio Avila-Uribe is an environmental economist at the European Commission's Joint Research Centre working on the economic impacts of climate change, air pollution and environmental policy."
+page-layout: custom
+body-classes: page-home
+listing:
+  - id: working
+    contents: data/research.yml
+    include:
+      section: working
+    template: assets/research.ejs
+    sort: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 100
+  - id: published
+    contents: data/research.yml
+    include:
+      section: published
+    template: assets/research.ejs
+    sort: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 100
+  - id: wip
+    contents: data/research.yml
+    include:
+      section: wip
+    template: assets/research.ejs
+    sort: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 100
+  - id: policy
+    contents: data/research.yml
+    include:
+      section: policy
+    template: assets/research.ejs
+    sort: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 100
+---
+
+::: {.hero .wrap}
+::: hero-text
+<p class="kicker">Environmental economist · European Commission, JRC Seville</p>
+
+<h1 class="hero-name">Antonio Avila-Uribe</h1>
+
+<p class="hero-statement">The economic impacts of climate change, air pollution and environmental policy</p>
+
+I am an environmental and policy economist and Scientific Officer at the European Commission's Joint Research Centre, in the Energy, Mobility and Climate cluster, where I work on the aggregate impacts of climate change on the European Union.
+
+[I hold a PhD from the London School of Economics, master's degrees in Applied Social Data Science (LSE) and Economics (TSE), and a BSc in Economics from Pompeu Fabra University.]{.muted}
+
+::: profile-links
+[CV](cv/CV_Academic.pdf)
+[Google Scholar](https://scholar.google.com/citations?user=_Nk7cUgAAAAJ)
+[ORCID](https://orcid.org/0000-0003-3891-2761)
+[LinkedIn](https://www.linkedin.com/in/antonio-avila/)
+[Bluesky](https://bsky.app/profile/antonioavilauribe.com)
+[X](https://x.com/a_avilauribe)
+[GitHub](https://github.com/avila-a)
+:::
+:::
+
+```{=html}
+<figure class="hero-portrait">
+  <picture>
+    <source type="image/webp" srcset="images/portrait-360.webp 360w, images/portrait-720.webp 720w" sizes="(min-width: 820px) 300px, 60vw">
+    <img src="images/portrait-720.jpg" srcset="images/portrait-360.jpg 360w, images/portrait-720.jpg 720w" sizes="(min-width: 820px) 300px, 60vw" width="720" height="900" alt="Portrait of Antonio Avila-Uribe" fetchpriority="high">
+  </picture>
+</figure>
+```
+:::
+
+::: interests
+::: wrap
+<h2 class="interests-label" id="interests">Research interests</h2>
+<ul class="interests-grid" aria-labelledby="interests">
+<li>Climate change and macroeconomic outcomes</li>
+<li>Air pollution, income, labour outcomes and inequality</li>
+<li>Economic effects of environmental policy and strategic regulator behaviour</li>
+</ul>
+:::
+:::
+
+::: {#research .research .wrap}
+## Research
+
+### Working papers {.section-label}
+
+::: {#working}
+:::
+
+### Publications {.section-label}
+
+::: {#published}
+:::
+
+### Work in progress {.section-label}
+
+::: {#wip}
+:::
+
+### Policy writing {.section-label}
+
+::: {#policy}
+:::
+:::

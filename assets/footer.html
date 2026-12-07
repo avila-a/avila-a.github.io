@@ -1,0 +1,45 @@
+</main>
+<footer id="contact" class="site-footer">
+  <div class="wrap site-footer-inner">
+    <div>
+      <p class="footer-title">Get in touch</p>
+      <a href="mailto:antonio.avila-uribe@ec.europa.eu">antonio.avila-uribe[at]ec.europa.eu</a>
+    </div>
+    <p class="footer-copy">© Antonio Avila-Uribe</p>
+  </div>
+</footer>
+<script>
+  // Abstract toggles on the research list.
+  document.querySelectorAll(".abstract-toggle").forEach(function (btn) {
+    var panel = document.getElementById(btn.getAttribute("aria-controls"));
+    if (!panel) return;
+    btn.addEventListener("click", function () {
+      var open = btn.getAttribute("aria-expanded") === "true";
+      btn.setAttribute("aria-expanded", String(!open));
+      panel.hidden = open;
+    });
+  });
+  // Mark the current page in the main navigation.
+  document.querySelectorAll(".site-nav a").forEach(function (a) {
+    if (a.pathname === location.pathname && !a.hash) a.setAttribute("aria-current", "page");
+  });
+  // Sticky header: hide while scrolling down, show again on any scroll up.
+  (function () {
+    var header = document.querySelector(".site-header");
+    if (!header) return;
+    var lastY = window.scrollY, ticking = false;
+    function update() {
+      var y = window.scrollY, delta = y - lastY;
+      if (y < header.offsetHeight) header.classList.remove("is-hidden");
+      else if (delta > 6) header.classList.add("is-hidden");
+      else if (delta < -6) header.classList.remove("is-hidden");
+      if (Math.abs(delta) > 6) lastY = y;
+      ticking = false;
+    }
+    window.addEventListener("scroll", function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+    // Keep it visible while a keyboard user is in it.
+    header.addEventListener("focusin", function () { header.classList.remove("is-hidden"); });
+  })();
+</script>
