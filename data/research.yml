@@ -1,0 +1,182 @@
+# Research items, in display order. Read by the home page (assets/research.ejs) and by the
+# PDF CV (cv/typst/cv.typ). Everything else on the CV is in data/cv.yml.
+#
+# section:  working | published | wip | policy   (which list the item appears in)
+#           CV: published -> Publications; working and wip -> Work in progress; policy is left out.
+# Optional fields:
+#   id         short name; data/cv.yml presentations point to papers by it
+#   label      small blue kicker above the title (e.g. "Job market paper")
+#   url        where the title links to
+#   coauthors  shown as "with A and B"           - list of {name, url}
+#   et_al      true: more co-authors than listed ("with A and others")
+#   authors    full author list (publications)   - list of {name, url, me: true}
+#   venue      series or journal, set in italics
+#   issue      text after the venue (e.g. "No. 411", "48 (2025)")
+#   note       status line (e.g. "Draft available on request")
+#   summary    short paragraph shown under the title
+#   abstract   full abstract, one string per paragraph, behind an "Abstract" toggle
+#   links      list of {text, url}
+#   figure     {name, alt, width, height}; name = file stem in images/ (see scripts/optimise_images.R)
+# CV-only fields (Markdown: **bold**, *italic*, [text](url)):
+#   cv_title   title on the CV when it differs from the site's
+#   cv_lines   the "| ..." lines under the title on the CV, after the co-author line.
+#              Without it the CV shows "venue issue" (working papers) and the note.
+
+- section: working
+  id: us-pm25-gdp
+  label: Job market paper
+  title: "The effect of air pollution on US aggregate production"
+  url: cv/US_PM2_5_WP_PMsmoke.pdf
+  venue: LSE Geography and Environment Discussion Paper Series
+  issue: "No. 39"
+  summary: >-
+    I study the effects of PM2.5 on county-level GDP, GDP per capita and GDP per employee in the
+    United States (2006–2018), instrumenting exposure with wildfire-induced PM2.5 from
+    air-trajectory simulations. There is no overall effect, but economically relevant negative
+    effects appear in rural areas, on working days, and where base pollution is above the median.
+  abstract:
+    - >-
+      Air pollution is known to have adverse effects on individuals’ health, labour market
+      performance, and human capital accumulation, all determinants of a country’s overall
+      economic activity. So what are the effects of air pollution on aggregate economic
+      production? To answer this, I study the effects of PM2.5 on county-level GDP, GDP per
+      capita, and GDP per employee in the United States (2006-2018) by exploiting a detailed
+      dataset of yearly air pollution exposure by county and a set of instrumental variables. My
+      main specification uses exogenous year-to-year variation in predicted wildfire-induced PM2.5
+      exposure. Contrary to a recent study for the European Union, which found large negative
+      effects in all regions, my results show no such effect for the US. However, these headline
+      results mask spatial and temporal heterogeneity. Economically relevant negative effects
+      appear in rural areas, during working days, where base levels of air pollution are above
+      the median, and in the trade sector and educational services. The results are robust to
+      various alternative specifications and instruments previously used in the literature.
+      Simple back-of-the-envelope calculations using the Clean Air Act show that its
+      nationwide air pollution reduction abatement costs were 30% smaller than its benefits in
+      rural areas’ GDP through its air pollution reduction. My results suggest further air
+      pollution reduction policies would be beneficial even if we only consider the lower bound
+      of short-term market costs, greatly increasing their political feasibility.
+  links:
+    - text: PDF
+      url: cv/US_PM2_5_WP_PMsmoke.pdf
+    - text: Thread on X
+      url: https://twitter.com/a_avilauribe/status/1641436446233083911
+  cv_lines:
+    - "*WP available at* [avila-a.github.io/cv/US_PM2_5_WP_PMsmoke.pdf](https://avila-a.github.io/cv/US_PM2_5_WP_PMsmoke.pdf)"
+    - "*LSE Geography and Environment Discussion Paper Series (39)*"
+  figure:
+    name: map-pm25
+    alt: "Map of average PM2.5 exposure by US county, 2001–2018, highest in California and the East"
+    width: 960
+    height: 604
+
+- section: working
+  id: london-lez-education
+  title: "Putting Low Emission Zones to the test: the effect of London’s LEZ on education"
+  cv_lines:
+    - "*Available as Grantham Research Institute’s WP No. 411*"
+  url: https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2024/08/working-paper-411-Avila-Uribe-et-al.-August-2024.pdf
+  coauthors:
+    - name: Sefi Roth
+      url: https://sites.google.com/site/sefijroth
+    - name: Brian Shields
+  venue: Grantham Research Institute Working Paper
+  issue: "No. 411"
+  abstract:
+    - >-
+      This paper evaluates the impact of London’s Low-Emission Zone (LEZ) on test scores among
+      elementary school students in England. Utilising administrative data for the years
+      2005-2015, we employ a difference-in-differences approach to assess the LEZ’s effect on
+      standardised Key Stage 2 results (age 11). Our analysis reveals a statistically and
+      economically significant improvement of 0.09 standard deviations in test scores for students
+      within the LEZ compared to those in other urban control areas. Importantly, we also find
+      that the LEZ policy has larger positive effects in low-performing schools, demonstrating its
+      potential to significantly reduce educational disparities.
+  links:
+    - text: PDF
+      url: https://www.lse.ac.uk/granthaminstitute/wp-content/uploads/2024/08/working-paper-411-Avila-Uribe-et-al.-August-2024.pdf
+
+- section: working
+  id: eu-climate-risk-burden
+  title: "The unequal burden of rising climate risks across regions and societies in Europe"
+  url: https://www.researchsquare.com/article/rs-6369925/v1
+  coauthors:
+    - name: Luc Feyen
+  et_al: true
+  note: Under review
+  links:
+    - text: Preprint
+      url: https://www.researchsquare.com/article/rs-6369925/v1
+  cv_lines:
+    - "*Available as a Working Paper* [here](https://www.researchsquare.com/article/rs-6369925/v1) *– Under review*"
+
+- section: working
+  id: german-lez
+  title: "The effect of Low Emission Zones in local production: The case of German cities"
+  note: Draft available on request
+  cv_lines:
+    - "*Working paper available upon request*"
+  summary: >-
+    Using the staggered introduction of Low Emission Zones in German cities since 2008, this paper
+    provides the first estimates of their impact on the growth and structure of the local economy.
+    Their application permanently reduced local GDP by 4.5% on average, driven by lower
+    productivity and employment, and shifted the local economy away from industry (from 25% to
+    23.5% of GVA).
+
+- section: published
+  id: behaviour-air-pollution-vulnerability
+  title: "The role of behaviour in vulnerability to air pollution—a framework and evidence review"
+  url: https://doi.org/10.3389/fenvh.2026.1690373
+  authors:
+    - name: Antonio Avila-Uribe
+      me: true
+    - name: Anomitro Chatterjee
+    - name: Daire McCoy
+    - name: Ganga Shreedhar
+  venue: Frontiers in Environmental Health
+  issue: "5 (2026)"
+  links:
+    - text: Journal
+      url: https://doi.org/10.3389/fenvh.2026.1690373
+
+- section: published
+  id: crm2025-gender-adaptation
+  title: "The role of gender in firm-level climate change adaptation behaviour: insights from small businesses in Senegal and Kenya"
+  cv_title: "The role of gender in firm-level climate change adaptation behaviour: Insights from small businesses in Senegal and Kenya"
+  url: https://doi.org/10.1016/j.crm.2025.100699
+  authors:
+    - name: Kate Gannon
+    - name: Shaikh Eskander
+    - name: Antonio Avila-Uribe
+      me: true
+    - name: Elena Castellano
+    - name: Mamadou Diop
+    - name: Dorice Agol
+  venue: Climate Risk Management
+  issue: "48 (2025)"
+  links:
+    - text: Journal
+      url: https://doi.org/10.1016/j.crm.2025.100699
+
+- section: wip
+  id: eu-air-monitoring
+  title: "Strategic air pollution monitoring: a European review"
+  cv_title: "Strategic Air Pollution Monitoring: A European review"
+  cv_lines:
+    - "*Working paper available upon request*"
+
+- section: wip
+  id: depth-damage-nuts3
+  title: "Calibration of depth damage functions for Europe’s NUTS3 regions"
+  cv_title: "Calibration of Depth Damage Functions for Europe’s NUTS3 regions"
+
+- section: policy
+  title: "Flight from Russia"
+  url: https://cepr.org/voxeu/columns/flight-russia
+  coauthors:
+    - name: Dzhamilya Nigmatulina
+      url: https://sites.google.com/view/dzhamilyanigmatulina/home
+  links:
+    - text: CEPR VoxEU
+      url: https://cepr.org/voxeu/columns/flight-russia
+    - text: Nada es Gratis
+      url: https://nadaesgratis.es/admin/que-nos-dicen-los-billetes-de-avion-de-la-diaspora-rusa-por-la-guerra
+      note: (in Spanish)

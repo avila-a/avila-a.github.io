@@ -1,0 +1,32 @@
+# Local working notes (never pushed)
+webpage_improvement/
+
+# Assistant / tooling config (never pushed)
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+AGENTS.md
+GEMINI.md
+.cursor/
+.cursorrules
+.aider*
+.github/copilot-instructions.md
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.Rproj.user/
+.Rhistory
+
+# Quarto build output (if publishing via GitHub Actions)
+/.quarto/
+/_site/
+
+# LaTeX CV sources (to be migrated to Typst later)
+cv/CV_Academic/
+
+# Original figures downloaded from the old site (source material, not published as-is)
+figures/
+
+**/*.quarto_ipynb

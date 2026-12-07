@@ -1,0 +1,190 @@
+# CV data for the PDF CV (cv/typst/cv.typ). Papers are in data/research.yml.
+#
+# Text fields accept a small Markdown subset: **bold**, *italic*, [text](url), and
+# ~subscript~ (e.g. PM~2.5~). Entries render in the order they appear here.
+
+profile:
+  name: Antonio Avila-Uribe
+  email: antonio.avila-uribe@ec.europa.eu
+  website:
+    url: https://www.antonioavilauribe.com
+    label: antonioavilauribe.com
+  links:
+    - name: LinkedIn
+      url: https://linkedin.com/in/antonio-avila/
+      label: linkedin.com/in/antonio-avila
+
+education:
+  - degree: MPhil/PhD in Economic Geography
+    dates: Sep. 2020 – Jul. 2024
+    institution: London School of Economics and Political Science (LSE)
+    location: London, UK
+    items: []
+  - degree: MSc Applied Social Data Science
+    dates: Sep. 2019 – Sep. 2020
+    institution: London School of Economics and Political Science (LSE)
+    location: London, UK
+    items:
+      - "*Distinction*"
+  - degree: Master in Economics (M1)
+    dates: Sep. 2017 – Jun. 2018
+    institution: Toulouse School of Economics (TSE)
+    location: Toulouse, France
+    items:
+      - "*Insignis Cum Laude*"
+      - "**GPA:** 15.3 / 20, top 10 of the promotion (42 students)"
+  - degree: BSc Economics
+    dates: Sep. 2014 – Jun. 2018
+    institution: Pompeu Fabra University (UPF)
+    location: Barcelona, Spain
+    items:
+      - "**GPA:** 8.6 / 10, top 10 of the promotion (140 students)."
+      - "**Officially recognised as:** BSc Economics by Université Toulouse Capitole (UT1), with *Summa Cum Laude*."
+
+experience:
+  - title: Scientific Officer
+    dates: Aug. 2024 – Present
+    org: Joint Research Centre - European Commission
+    location: Seville, Spain
+    summary: Research on the aggregate impacts of Climate Change on the European Union.
+    items: []
+  - title: Graduate Teacher Assistant
+    dates: Oct. 2021 – Apr. 2024
+    org: London School of Economics and Political Science (LSE)
+    location: London, UK
+    summary: "Plan, assist, and present practical seminars and selected lectures of statistical methods in two classes:"
+    items:
+      - "**Techniques of spatial economic analysis:** A master-level class on advanced econometric spatial analysis. *(LSE class teacher awards 2023)*"
+      - "**Introduction to geographical research:** First-year undergraduate course that introduces core statistical concepts."
+  - title: Graduate Research Assistant
+    dates: Oct. 2020 – Jan. 2021, Jul. 2021 – Dec. 2022
+    org: London School of Economics and Political Science (LSE) - GRI
+    location: London, UK
+    summary: Performed literature reviews, theoretical modelling and econometric analysis for two academic projects. My contributions were significant enough to be included as a co-author of the resulting publications.
+    items:
+      - "**Project 1:** Performed descriptive and econometric analysis on the adaptation to climate change among female-led enterprises in sub-Saharan Africa. (Working paper)"
+      - "**Project 2:** Designed a new theoretical model of air pollution vulnerability and helped manage a survey of over 1500 respondents in London and Birmingham. (Working paper)"
+  - title: President of *Periodo Solidario*
+    dates: Dec. 2018 – Present
+    org: "[Periodo Solidario - PeriodoSolidario.org](https://periodosolidario.org/)"
+    location: Barcelona, Spain
+    summary: Lead nonprofit association that advocates for women’s health and hygiene, providing cheaper and eco-friendly products to low-income communities and educating on their awareness and use.
+    items:
+      - Define the association’s objectives and strategic plan.
+      - Coordinate the economic activity and the work of our small wholesales team.
+      - Build partnerships with associations in developing countries, international providers and sales partners.
+  - title: Geospatial Data Scientist
+    dates: Jun.– Dec. 2021, Jul.– Aug. 2022
+    org: 505 Economics
+    location: London, UK
+    summary: "I helped construct a global database of local-level Human Development Index, Life Expectancy and Educational attainment (94,836 regions, 20 years, [link](https://www.mckinsey.com/~/media/mckinsey/mckinsey%20global%20institute/our%20research/pixels%20of%20progress/mgi-pixels-of-progress-technical-appendix.pdf)). This was done with a downsampling method developed by myself and proved high out-of-sample accuracy."
+    items: []
+  - title: Graduate Research Intern
+    dates: Aug.– Sep. 2020, Aug.– Sep. 2021
+    org: Banco de España (BDE) - Research Department
+    location: Madrid, Spain
+    summary: Conducted independent research on the effect of environmental policies and changes in pollution levels on economic outcomes under the supervision of Laura Hospido.
+    items:
+      - Looked at the effect of German Low Emission Zones on their local GDP with a Synthetic Control Method.
+      - Planned a project to estimate the effect of air pollution (PM~2.5~) concentrations on US’ GDP.
+  - title: Graduate Research Assistant
+    dates: Sep. 2018 – Feb. 2019
+    org: Pompeu Fabra University (UPF)
+    location: Barcelona, Spain
+    summary: "Planned and conducted econometric analyses for a paper on the effects of political uncertainty on birth outcomes by Ainoa Aparicio and Libertad González (currently published at [doi.org/10.1002/hec.4201](https://doi.org/10.1002/hec.4201))."
+    items:
+      - Performed data research and preparation from historical surveys and large databases (>1.5 million observations).
+      - Conducted advanced causal econometric modelling, analysis and presentation of results with Stata (IV panel data).
+      - Analysed geospatial data and created the cartographic elements of the paper.
+  - title: Research Assistant
+    dates: Mar. – Jul. 2018
+    org: Toulouse School of Economics (TSE-IDEI)
+    location: Toulouse, France
+    summary: Supported Professor Arnaud Reynaud by analysing data for a study commissioned by the Government of Andorra to estimate the causal effect of public water price variation on households and businesses’ consumption.
+    items: []
+
+# `paper` is a paper id from data/research.yml. Grouped on the CV by paper, in order of
+# first appearance.
+presentations:
+  - paper: german-lez
+    venue: EAERE, Rimini
+    date: 29 June 2022
+  - paper: german-lez
+    venue: LSE-Imperial College Workshop in Environmental Economics
+    date: 20 June 2022
+  - paper: german-lez
+    venue: Global Conference on Economic Geography, Dublin
+    date: 9 June 2022
+  # - paper: german-lez
+  #   venue: GCEG, Dublin
+  #   date: 9 June 2022
+  # Given under an earlier title: "The effect of Low Emission Zones in the local economy:
+  # A synthetic control approach to German cities"
+  # - paper: german-lez
+  #   venue: Banco de España - Research department
+  #   date: 20 July 2020
+  - paper: us-pm25-gdp
+    venue: Environment Day, LSE
+    date: 2 May 2023
+  - paper: us-pm25-gdp
+    venue: XXI Mannheim Conference on Energy and the Environment, ZEW
+    date: 9 May 2023
+  - paper: us-pm25-gdp
+    venue: European Economic Association - ESEM, Barcelona
+    date: 31 October 2023
+
+service:
+  - title: "Referee for:"
+    text: Behavioural Public Policy, The Human Development Report Office (UNDP), and Nature
+    org:
+    date: 2023-Present
+  - title: Organizer of the Applied Methods Reading Group
+    text:
+    org: LSE - Geography department
+    date: 2023-2024
+
+courses:
+  - title: Statistical Learning online course
+    org: Stanford University, US
+    date: August 2019
+    note:
+  - title: Advanced Quantitative Methods diploma
+    org: UPF, Barcelona, Spain
+    date: November 2017
+    note: "“For a high specialisation level in theoretical content and quantitative methods”"
+  - title: Scientific Writing course
+    org: ICM, Barcelona, Spain
+    date: September 2015
+    note: 36 hours of lectures
+
+grants:
+  - title: Highly Commended at the LSE Class Teacher Awards
+    org: LSE
+    date: May 2023
+  - title: Full Scholarship for studies in Economics
+    org: “La Caixa” Foundation
+    date: April 2022
+  - title: Full Scholarship for studies in Economics - 2 years
+    org: Banco de España (BdE)
+    date: March 2019
+  # - title: Full Scholarship for studies in Social Sciences*
+  #   org: Ramón Areces Foundation
+  #   date: March 2019
+  #   note: "*I Had to refuse it after having already accepted the BdE scholarship."
+  - title: Erasmus Internship grant
+    org: Spanish Ministry of Education
+    date: March 2018
+  - title: MOBINT Scholarship
+    org: AGAUR - Catalan regional government
+    date: March 2017
+  - title: Erasmus Scholarship
+    org: Spanish Ministry of Education
+    date: March 2017
+
+skills:
+  - label: Languages
+    value: English (fluent), Spanish (fluent), Catalan (fluent, C1), French (B2)
+  - label: Programming languages
+    value: Stata, R, Python, SQL, HTML, Matlab
+  - label: Software
+    value: ArcGIS, QGIS
