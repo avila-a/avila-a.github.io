@@ -49,6 +49,8 @@ format:
     canonical-url: true
     # No maths on the site: stops listing pages loading MathJax and its polyfill (~375 KiB, render-blocking).
     html-math-method: plain
+    # Page titles already include the name; stop Quarto appending the site title again.
+    title-prefix: ""
     toc: false
     anchor-sections: false
     smooth-scroll: false
