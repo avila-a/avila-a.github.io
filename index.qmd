@@ -22,6 +22,15 @@ listing:
     filter-ui: false
     sort-ui: false
     page-size: 100
+  - id: report
+    contents: data/research.yml
+    include:
+      section: report
+    template: assets/research.ejs
+    sort: false
+    filter-ui: false
+    sort-ui: false
+    page-size: 100
   - id: wip
     contents: data/research.yml
     include:
@@ -97,6 +106,11 @@ I am an environmental and policy economist and Scientific Officer at the Europea
 ### Publications {.section-label}
 
 ::: {#published}
+:::
+
+### Reports {.section-label}
+
+::: {#report}
 :::
 
 ### Work in progress {.section-label}

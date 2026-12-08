@@ -1,8 +1,9 @@
 # Research items, in display order. Read by the home page (assets/research.ejs) and by the
 # PDF CV (cv/typst/cv.typ). Everything else on the CV is in data/cv.yml.
 #
-# section:  working | published | wip | policy   (which list the item appears in)
-#           CV: published -> Publications; working and wip -> Work in progress; policy is left out.
+# section:  working | published | report | wip | policy   (which list the item appears in)
+#           CV: published -> Publications; report -> Reports; working and wip -> Work in progress;
+#           policy is left out.
 # Optional fields:
 #   id         short name; data/cv.yml presentations point to papers by it
 #   label      small blue kicker above the title (e.g. "Job market paper")
@@ -238,6 +239,32 @@
   links:
     - text: Journal
       url: https://doi.org/10.1016/j.crm.2025.100699
+
+- section: report
+  id: jrc-regional-climate-risks
+  title: "Regional economic climate risks in Europe: early insights from a spatial growth model"
+  url: https://doi.org/10.2776/9583538
+  authors:
+    - name: Ignazio Mongelli
+    - name: Antonio Avila-Uribe
+      me: true
+    - name: Joachim Maes
+    - name: Jorge Duran Laguna
+    - name: Luc Feyen
+    - name: Juan Carlos Ciscar Martinez
+  venue: JRC report, Publications Office of the European Union
+  issue: "EUR 40494 (2025)"
+  summary: >-
+    We assess the size and geography of the economic consequences of climate risks for Europe’s
+    NUTS3 regions, using a new regional growth model that accounts for spatial spillovers. Under
+    2°C of global warming by 2050, seven impact categories reduce EU GDP by 0.7% on average, with
+    Southern and Eastern Europe hit hardest; current cohesion funding only partly mitigates this
+    pattern.
+  links:
+    - text: Report
+      url: https://doi.org/10.2776/9583538
+    - text: JRC repository
+      url: https://publications.jrc.ec.europa.eu/repository/handle/JRC143093
 
 - section: wip
   id: eu-air-monitoring

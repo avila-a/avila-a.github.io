@@ -125,10 +125,10 @@
 #let field(p, key) = p.at(key, default: none)
 #let cv-title(p) = if blank(field(p, "cv_title")) { p.title } else { p.cv_title }
 
-// A paper: bold quoted title, then "| ..." lines. Published papers link the title
-// to `url` and show "Venue, issue" after it.
+// A paper: bold quoted title, then "| ..." lines. Published papers and reports link the
+// title to `url` and show "Venue, issue" after it.
 #let paper(p) = {
-  let published = p.section == "published"
+  let published = p.section in ("published", "report")
   let title-text = strong["#cv-title(p)"]
   if published and not blank(field(p, "url")) { title-text = link(p.url, title-text) }
   let head = title-text

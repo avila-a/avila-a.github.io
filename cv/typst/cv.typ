@@ -27,8 +27,11 @@
 #section[Publications]
 #for p in papers.filter(p => p.section == "published") { paper(p) }
 
+#section[Reports]
+#for p in papers.filter(p => p.section == "report") { paper(p) }
+
 #section[Work in progress]
-#for p in papers.filter(p => p.section != "published") { paper(p) }
+#for p in papers.filter(p => p.section in ("working", "wip")) { paper(p) }
 
 #section[Presentations at conferences]
 #{
