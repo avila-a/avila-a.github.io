@@ -47,6 +47,8 @@ format:
       light: [assets/theme.scss]
     lang: en-GB
     canonical-url: true
+    # No maths on the site: stops listing pages loading MathJax and its polyfill (~375 KiB, render-blocking).
+    html-math-method: plain
     toc: false
     anchor-sections: false
     smooth-scroll: false
