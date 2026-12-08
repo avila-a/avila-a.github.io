@@ -10,7 +10,6 @@ project:
   # Listed one by one so stray local PDFs in cv/ are never published by accident.
   resources:
     - cv/CV_Academic.pdf
-    - cv/CV_Academic_jm.pdf
     - cv/US_PM2_5_WP_PMsmoke.pdf
     - cv/German_LEZ_WP.pdf
     - cv/German_LEZ_WP_did.pdf
