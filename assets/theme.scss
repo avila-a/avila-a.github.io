@@ -208,7 +208,11 @@ a:focus-visible, button:focus-visible {
 .hero-portrait {
   flex: 1 1 260px;
   max-width: 300px;
-  margin: 0;
+  // Below the text (phones, narrow tablets): centre it horizontally.
+  // Side by side with the text, the text column takes all spare width, so these margins do nothing.
+  margin: 0 auto;
+  // Side by side with the text (laptop and wider): centre it against the text block.
+  align-self: center;
   img {
     display: block;
     width: 100%;
